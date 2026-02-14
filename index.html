@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlRoot">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hamed Dhieb | UI/UX Designer & Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="layout">
+    <!-- FIXED LEFT SECTION (Profile & Bio) -->
+    <aside class="sidebar fixed-section">
+      <div class="sidebar-inner">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+        </div>
+        <div class="profile-photo-wrap profile-photo-wrap--highlight">
+          <img src="profile.jpg" alt="Hamed Dhieb" class="profile-photo">
+        </div>
+        <h1 class="name name--highlight">Hamed Dhieb</h1>
+        <p class="tagline" data-i18n="tagline">UI/UX Designer · Web Developer · CEO & Co-founder</p>
+        <ul class="bio-list">
+          <li data-i18n="bio1">🎓 22 · Student at ISAMS University, Sfax</li>
+          <li data-i18n="bio2">🎨 UI/UX Designer & Web Developer</li>
+          <li data-i18n="bio3">🚀 Co-founder & CEO · Scaniha.com, Digiplus, Kestipro, Future Project</li>
+          <li data-i18n="bio4">🤖 Crolink.tech AI platform · Vibe coder</li>
+          <li data-i18n="bio5">💼 Worked with multiple companies</li>
+        </ul>
+        <button type="button" class="btn-contact" id="openContactModal" aria-label="Open contact form" data-i18n="contactBtn">📬 Contact</button>
+        <div class="contact-details">
+          <p>📧 <a href="mailto:contact@scaniha.com">contact@scaniha.com</a></p>
+          <p><a href="https://maps.app.goo.gl/R1dLPpNNriF4A844A" target="_blank" rel="noopener" data-i18n="location" class="location-link">📍 Sfax, Tunisia · View on map</a></p>
+          <p><a href="https://www.instagram.com/hamed_dhieb1/" target="_blank" rel="noopener">📷 Instagram @hamed_dhieb1</a></p>
+        </div>
+        <footer class="sidebar-footer">
+          <span class="bento-logo">◇</span>
+          <a href="https://scaniha.com" target="_blank" rel="noopener" data-i18n="navScaniha">Scaniha</a>
+          <span class="sep">|</span>
+          <a href="https://crolink.tech" target="_blank" rel="noopener">Crolink.tech</a>
+          <span class="sep">|</span>
+          <a href="#" data-i18n="navExplore">Explore</a>
+        </footer>
+      </div>
+    </aside>
+
+    <!-- SCROLLABLE RIGHT SECTION -->
+    <main class="main-content">
+      <p class="greeting" data-i18n="greeting">Hi, I'm Hamed 👋</p>
+
+      <div class="cards-grid">
+        <div class="card card-avatar card--highlight">
+          <img src="profile.jpg" alt="Hamed Dhieb" class="avatar-img">
+          <span class="card-label" data-i18n="thatsMe">That's me</span>
+        </div>
+
+        <a href="https://scaniha.com" class="card card-dribbble" target="_blank" rel="noopener">
+          <span class="card-icon">🌐</span>
+          <p class="card-title" data-i18n="scanihaCard">Scaniha.com · My main venture</p>
+          <span class="card-link">scaniha.com</span>
+        </a>
+
+        <a href="https://maps.app.goo.gl/R1dLPpNNriF4A844A" class="card card-map card-map--link" target="_blank" rel="noopener">
+          <div class="map-wrap map-wrap--placeholder">
+            <span class="map-placeholder-icon">📍</span>
+            <span class="map-placeholder-text" data-i18n="viewLocation">View my location</span>
+          </div>
+          <p class="map-caption" data-i18n="mapCaption">Sfax, Tunisia</p>
+        </a>
+
+        <a href="https://www.instagram.com/hamed_dhieb1/" class="card card-instagram" target="_blank" rel="noopener">
+          <span class="card-icon">📷</span>
+          <p class="card-title" data-i18n="instagramCard">Follow me on Instagram</p>
+          <p class="card-handle">@hamed_dhieb1</p>
+          <button type="button" class="btn-follow" data-i18n="followMe">Follow</button>
+        </a>
+      </div>
+
+      <h2 class="section-heading" data-i18n="sectionVentures">🚀 Ventures & projects</h2>
+
+      <div class="cards-grid">
+        <a href="https://scaniha.com" class="card card-noodle" target="_blank" rel="noopener">
+          <span class="noodle-logo">Scaniha.com</span>
+          <span class="card-sublabel" data-i18n="ceo">CEO</span>
+        </a>
+        <a href="https://crolink.tech" class="card card-venture" target="_blank" rel="noopener">
+          <span class="venture-name">Crolink.tech</span>
+          <span class="card-sublabel" data-i18n="aiPlatform">AI platform</span>
+        </a>
+        <div class="card card-venture">
+          <span class="venture-name">Digiplus</span>
+          <span class="card-sublabel" data-i18n="cofounder">Co-founder</span>
+        </div>
+        <div class="card card-venture">
+          <span class="venture-name">Kestipro</span>
+          <span class="card-sublabel" data-i18n="cofounder">Co-founder</span>
+        </div>
+        <div class="card card-venture">
+          <span class="venture-name">Future Project</span>
+          <span class="card-sublabel" data-i18n="cofounder">Co-founder</span>
+        </div>
+        <div class="card card-venture">
+          <span class="venture-name">Vibe coder</span>
+          <span class="card-sublabel">Dev</span>
+        </div>
+      </div>
+
+      <section class="art-section">
+        <h2 class="section-heading" data-i18n="sectionWork">💼 UI/UX & Web development</h2>
+        <p class="section-desc" data-i18n="sectionWorkDesc">I design and build digital products and have worked with multiple companies. Get in touch for projects or collaboration.</p>
+      </section>
+    </main>
+  </div>
+
+  <!-- Contact popup (square, rounded, professional) -->
+  <div class="modal-overlay" id="contactModal" aria-hidden="true">
+    <div class="modal modal--card" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+      <div class="modal__inner">
+        <button type="button" class="modal-close" id="closeContactModal" aria-label="Close">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M15 5L5 15M5 5l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <h2 class="modal-title" id="modalTitle" data-i18n="modalTitle">Get in touch</h2>
+        <p class="modal-subtitle" data-i18n="modalSubtitle">Reach out anytime — I’d love to hear from you.</p>
+
+        <a href="tel:+5511999999999" class="btn-call" data-i18n="callMe">
+          <span class="btn-call-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          Call me
+        </a>
+
+        <form class="contact-form" id="contactForm">
+          <label for="contactName" data-i18n="labelName">Name</label>
+          <input type="text" id="contactName" name="name" required data-i18n-placeholder="placeholderName" autocomplete="name">
+
+          <label for="contactEmail" data-i18n="labelEmail">Email</label>
+          <input type="email" id="contactEmail" name="email" required data-i18n-placeholder="placeholderEmail" autocomplete="email">
+
+          <label for="contactPhone" data-i18n="labelPhone">Phone</label>
+          <input type="tel" id="contactPhone" name="phone" data-i18n-placeholder="placeholderPhone" autocomplete="tel">
+
+          <label for="contactMessage" data-i18n="labelMessage">Message</label>
+          <textarea id="contactMessage" name="message" rows="3" required data-i18n-placeholder="placeholderMessage"></textarea>
+
+          <button type="submit" class="btn-submit" data-i18n="sendMessage">Send message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var TRANSLATIONS = {
+        en: {
+          tagline: 'UI/UX Designer · Web Developer · CEO & Co-founder',
+          bio1: '🎓 22 · Student at ISAMS University, Sfax',
+          bio2: '🎨 UI/UX Designer & Web Developer',
+          bio3: '🚀 Co-founder & CEO · Scaniha.com, Digiplus, Kestipro, Future Project',
+          bio4: '🤖 Crolink.tech AI platform · Vibe coder',
+          bio5: '💼 Worked with multiple companies',
+          contactBtn: '📬 Contact',
+          location: '📍 Sfax, Tunisia · View on map',
+          navScaniha: 'Scaniha',
+          navExplore: 'Explore',
+          greeting: "Hi, I'm Hamed 👋",
+          thatsMe: "That's me",
+          scanihaCard: 'Scaniha.com · My main venture',
+          viewLocation: 'View my location',
+          mapCaption: 'Sfax, Tunisia',
+          instagramCard: 'Follow me on Instagram',
+          followMe: 'Follow',
+          sectionVentures: '🚀 Ventures & projects',
+          ceo: 'CEO',
+          aiPlatform: 'AI platform',
+          cofounder: 'Co-founder',
+          sectionWork: '💼 UI/UX & Web development',
+          sectionWorkDesc: 'I design and build digital products and have worked with multiple companies. Get in touch for projects or collaboration.',
+          modalTitle: 'Get in touch',
+          modalSubtitle: 'Reach out anytime — I\'d love to hear from you.',
+          callMe: 'Call me',
+          labelName: 'Name',
+          labelEmail: 'Email',
+          labelPhone: 'Phone',
+          labelMessage: 'Message',
+          placeholderName: 'Your name',
+          placeholderEmail: 'your@email.com',
+          placeholderPhone: '+1 234 567 8900',
+          placeholderMessage: 'Your message...',
+          sendMessage: 'Send message',
+          thankYou: 'Thanks! Your message has been sent.'
+        },
+        fr: {
+          tagline: 'Designer UI/UX · Développeur web · CEO & Co-fondateur',
+          bio1: '🎓 22 ans · Étudiant à l\'université ISAMS, Sfax',
+          bio2: '🎨 Designer UI/UX & Développeur web',
+          bio3: '🚀 Co-fondateur & CEO · Scaniha.com, Digiplus, Kestipro, Future Project',
+          bio4: '🤖 Plateforme IA Crolink.tech · Vibe coder',
+          bio5: '💼 Travail avec plusieurs entreprises',
+          contactBtn: '📬 Contact',
+          location: '📍 Sfax, Tunisie · Voir sur la carte',
+          navScaniha: 'Scaniha',
+          navExplore: 'Explorer',
+          greeting: 'Salut, je suis Hamed 👋',
+          thatsMe: "C'est moi",
+          scanihaCard: 'Scaniha.com · Ma principale entreprise',
+          viewLocation: 'Voir ma position',
+          mapCaption: 'Sfax, Tunisie',
+          instagramCard: 'Suivez-moi sur Instagram',
+          followMe: 'Suivre',
+          sectionVentures: '🚀 Projets et entreprises',
+          ceo: 'CEO',
+          aiPlatform: 'Plateforme IA',
+          cofounder: 'Co-fondateur',
+          sectionWork: '💼 UI/UX & Développement web',
+          sectionWorkDesc: 'Je conçois et construis des produits numériques et ai travaillé avec plusieurs entreprises. Contactez-moi pour des projets ou collaborations.',
+          modalTitle: 'Restons en contact',
+          modalSubtitle: 'Écrivez-moi quand vous voulez.',
+          callMe: 'M\'appeler',
+          labelName: 'Nom',
+          labelEmail: 'E-mail',
+          labelPhone: 'Téléphone',
+          labelMessage: 'Message',
+          placeholderName: 'Votre nom',
+          placeholderEmail: 'votre@email.com',
+          placeholderPhone: '+33 6 12 34 56 78',
+          placeholderMessage: 'Votre message...',
+          sendMessage: 'Envoyer',
+          thankYou: 'Merci ! Votre message a bien été envoyé.'
+        },
+        ar: {
+          tagline: 'مصمم واجهات · مطور ويب · المدير التنفيذي والشريك المؤسس',
+          bio1: '🎓 22 سنة · طالب بجامعة ISAMS، صفاقس',
+          bio2: '🎨 مصمم واجهات وتجربة مستخدم ومطور ويب',
+          bio3: '🚀 شريك مؤسس ومدير تنفيذي · Scaniha.com، Digiplus، Kestipro، Future Project',
+          bio4: '🤖 منصة Crolink.tech للذكاء الاصطناعي · Vibe coder',
+          bio5: '💼 عملت مع عدة شركات',
+          contactBtn: '📬 اتصل',
+          location: '📍 صفاقس، تونس · عرض على الخريطة',
+          navScaniha: 'Scaniha',
+          navExplore: 'استكشف',
+          greeting: 'مرحباً، أنا حامد 👋',
+          thatsMe: 'هذا أنا',
+          scanihaCard: 'Scaniha.com · مشروعي الرئيسي',
+          viewLocation: 'عرض موقعي',
+          mapCaption: 'صفاقس، تونس',
+          instagramCard: 'تابعني على إنستغرام',
+          followMe: 'متابعة',
+          sectionVentures: '🚀 المشاريع والشركات',
+          ceo: 'المدير التنفيذي',
+          aiPlatform: 'منصة ذكاء اصطناعي',
+          cofounder: 'شريك مؤسس',
+          sectionWork: '💼 واجهات المستخدم وتطوير الويب',
+          sectionWorkDesc: 'أصمم وأبني منتجات رقمية وعملت مع عدة شركات. تواصل معي للمشاريع أو التعاون.',
+          modalTitle: 'تواصل معي',
+          modalSubtitle: 'راسلني في أي وقت.',
+          callMe: 'اتصل بي',
+          labelName: 'الاسم',
+          labelEmail: 'البريد',
+          labelPhone: 'الهاتف',
+          labelMessage: 'الرسالة',
+          placeholderName: 'اسمك',
+          placeholderEmail: 'your@email.com',
+          placeholderPhone: '٩٦٦ ٥٠ ٠٠٠ ٠٠٠٠',
+          placeholderMessage: 'رسالتك...',
+          sendMessage: 'إرسال',
+          thankYou: 'شكراً! تم إرسال رسالتك.'
+        }
+      };
+
+      var currentLang = localStorage.getItem('portfolio-lang') || 'en';
+      var htmlRoot = document.getElementById('htmlRoot');
+
+      function applyLang(lang) {
+        currentLang = lang;
+        localStorage.setItem('portfolio-lang', lang);
+        var t = TRANSLATIONS[lang] || TRANSLATIONS.en;
+        htmlRoot.lang = lang === 'ar' ? 'ar' : lang === 'fr' ? 'fr' : 'en';
+        htmlRoot.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (t[key]) el.textContent = t[key];
+        });
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n-placeholder');
+          if (t[key]) el.placeholder = t[key];
+        });
+
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === lang ? 'true' : 'false');
+        });
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.getAttribute('data-lang'));
+        });
+      });
+      applyLang(currentLang);
+
+      var modal = document.getElementById('contactModal');
+      var openBtn = document.getElementById('openContactModal');
+      var closeBtn = document.getElementById('closeContactModal');
+      var form = document.getElementById('contactForm');
+
+      function openModal() {
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        openBtn.focus();
+      }
+
+      openBtn.addEventListener('click', openModal);
+      closeBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var msg = (TRANSLATIONS[currentLang] || TRANSLATIONS.en).thankYou;
+        alert(msg);
+        closeModal();
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
